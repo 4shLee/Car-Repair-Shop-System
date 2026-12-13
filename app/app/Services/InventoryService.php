@@ -61,6 +61,7 @@ class InventoryService
                 $part = $parts->get($item->part_id);
                 if (! $part) {
                     $allSatisfied = false;
+
                     continue;
                 }
 
@@ -179,7 +180,7 @@ class InventoryService
             $unreservedAvailable = max(0, $lockedPart->on_hand_qty - $lockedPart->reserved_qty);
             if ($remainingToConsumeFromReservation > $unreservedAvailable) {
                 throw ValidationException::withMessages([
-                    'quantity' => "Stock is reserved for other Job Orders. Only ".($reservedConsumed + $unreservedAvailable).' units can be issued to this Job Order.',
+                    'quantity' => 'Stock is reserved for other Job Orders. Only '.($reservedConsumed + $unreservedAvailable).' units can be issued to this Job Order.',
                 ]);
             }
 

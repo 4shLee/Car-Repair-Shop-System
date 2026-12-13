@@ -1,7 +1,5 @@
 <?php
 
-use App\Enums\UserRole;
-use App\Models\Employee;
 use App\Models\User;
 use Database\Seeders\DatabaseSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;

@@ -50,6 +50,6 @@ class ShopSetting extends Model
 
     public function formatMoney(string|int|float $amount): string
     {
-        return $this->currency_symbol . number_format((float) $amount, 2);
+        return $this->currency_symbol.number_format((float) $amount, 2);
     }
 }
