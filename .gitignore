@@ -1,0 +1,16 @@
+/app/vendor/
+/app/node_modules/
+/app/public/build/
+/app/public/hot
+/app/public/storage
+/app/storage/*.key
+/app/storage/pail
+/app/.env
+/app/.env.backup
+/app/.env.production
+/app/.env.testing
+/app/.phpunit.cache
+/app/.phpunit.result.cache
+/app/database/*.sqlite
+.DS_Store
+Thumbs.db
