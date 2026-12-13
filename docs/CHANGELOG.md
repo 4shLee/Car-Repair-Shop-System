@@ -4,6 +4,13 @@ All notable engineering, environment, application, and documentation changes for
 
 ---
 
+## [0.2.2] - 2026-12-13 — Black, White & Yellow UI Theme & Split-Card Login Redesign
+
+### Changed & Verified
+- Redesigned [guest.blade.php](file:///c:/Users/Student/Desktop/car-repair-shop-engineering-skills/app/resources/views/components/layouts/guest.blade.php) and [login.blade.php](file:///c:/Users/Student/Desktop/car-repair-shop-engineering-skills/app/resources/views/auth/login.blade.php) into a responsive two-column rounded card with password show/hide toggle, interactive highlight controls, and Black/White/Yellow horizon artwork.
+- Updated [app.blade.php](file:///c:/Users/Student/Desktop/car-repair-shop-engineering-skills/app/resources/views/components/layouts/app.blade.php) workshop shell to Black (`neutral-950`), White, and Yellow (`yellow-400`) highlights, and updated [FRONTEND_GUIDE.md](file:///c:/Users/Student/Desktop/car-repair-shop-engineering-skills/docs/FRONTEND_GUIDE.md).
+- Rebuilt Vite assets (`npm.cmd --prefix app run build`), verified `pint --test` (`passed`), `pest` (**12 passed, 123 assertions**), and live `/login` rendering (`http://127.0.0.1:8000`).
+
 ## [0.2.1] - 2026-12-13 — Hardening Checks, Code Formatting & Docs Sync
 
 ### Changed & Verified
