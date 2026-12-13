@@ -4,6 +4,11 @@ All notable engineering, environment, application, and documentation changes for
 
 ---
 
+## [0.2.3] - 2026-12-13 — Functions & Components Documentation
+
+### Added
+- Added [FUNCTIONS_AND_COMPONENTS.md](file:///c:/Users/Student/Desktop/car-repair-shop-engineering-skills/docs/FUNCTIONS_AND_COMPONENTS.md) documenting every backend service method, RBAC policy/gate, domain enum, model helper, Livewire/Blade component, and HTTP controller with usage examples.
+
 ## [0.2.2] - 2026-12-13 — Black, White & Yellow UI Theme & Split-Card Login Redesign
 
 ### Changed & Verified
